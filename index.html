@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Explorer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="hero">
+
+    <!-- Background -->
+    <img src="image/japan.jpg" id="bgImage">
+
+    <div class="overlay"></div>
+
+    <!-- Content -->
+    <div class="content">
+
+        <div class="left">
+
+            <span class="country" id="country">
+                Japan
+            </span>
+
+            <h1 id="title">
+                Nagano Prefecture
+            </h1>
+
+            <p id="description">
+                Nagano is famous for beautiful mountains,
+                temples, forests and traditional villages.
+                It is one of Japan's most popular travel
+                destinations.
+            </p>
+
+            <button class="explore">
+                Explore More
+            </button>
+
+        </div>
+
+        <div class="right">
+
+            <div class="card active"
+                 data-image="image/japan.jpg"
+                 data-country="Japan"
+                 data-title="Nagano Prefecture"
+                 data-description="Nagano is famous for beautiful mountains, temples and traditional villages.">
+
+                <img src="image/japan.jpg">
+
+                <h3>Japan</h3>
+
+            </div>
+
+            <div class="card"
+                 data-image="image/cox.jpg"
+                 data-country="Bangladesh"
+                 data-title="Cox's Bazar"
+                 data-description="The world's longest natural sea beach located in Bangladesh.">
+
+                <img src="image/cox.jpg">
+
+                <h3>Cox's Bazar</h3>
+
+            </div>
+
+            <div class="card"
+                 data-image="image/sajek.jpg"
+                 data-country="Bangladesh"
+                 data-title="Sajek Valley"
+                 data-description="A beautiful hill station full of clouds and green mountains.">
+
+                <img src="image/sajek.jpg">
+
+                <h3>Sajek</h3>
+
+            </div>
+
+            <div class="card"
+                 data-image="image/bandarban.jpg"
+                 data-country="Bangladesh"
+                 data-title="Bandarban"
+                 data-description="Bandarban is known for hills, waterfalls and breathtaking natural beauty.">
+
+                <img src="image/bandarban.jpg">
+
+                <h3>Bandarban</h3>
+
+            </div>
+
+            <div class="card"
+                 data-image="image/sundarban.jpg"
+                 data-country="Bangladesh"
+                 data-title="Sundarbans"
+                 data-description="The world's largest mangrove forest and home of the Royal Bengal Tiger.">
+
+                <img src="image/sundarban.jpg">
+
+                <h3>Sundarbans</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <div class="navigation">
+
+        <button id="prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <button id="next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
